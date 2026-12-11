@@ -83,11 +83,35 @@ Everything profiled for Shippeo is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Shippeo Webhooks](https://apis.io/asyncapis/shippeo/shippeo-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Shippeo Agentic Access](https://apis.io/agentic-access/shippeo/shippeo-agentic-access/)
+
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [Eta](https://apis.io/schemas/shippeo/shippeo-eta/)
+- [EventSubscription](https://apis.io/schemas/shippeo/shippeo-event-subscription/)
+- [EventSubscriptionInput](https://apis.io/schemas/shippeo/shippeo-event-subscription-input/)
+- [Position](https://apis.io/schemas/shippeo/shippeo-position/)
+- [PositionInput](https://apis.io/schemas/shippeo/shippeo-position-input/)
+- [TransportOrder](https://apis.io/schemas/shippeo/shippeo-transport-order/)
+- [TransportOrderInput](https://apis.io/schemas/shippeo/shippeo-transport-order-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Shippeo Context](https://apis.io/jsonld/shippeo/shippeo-context/)
 
 #### Collections (5)
 
@@ -98,6 +122,12 @@ Postman and Open Collection request collections.
 - [Shippeo Real-Time Transportation Visibility ETA and Status Event Subscriptions API](https://apis.io/collections/shippeo/open-shippeo-event-subscriptions-api/)
 - [Shippeo Real-Time Transportation Visibility ETA and Status Positions API](https://apis.io/collections/shippeo/open-shippeo-positions-api/)
 - [Shippeo Real-Time Transportation Visibility ETA and Status Transport Orders API](https://apis.io/collections/shippeo/open-shippeo-transport-orders-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Shippeo API Rules](https://apis.io/rules/shippeo/shippeo-rules/)
 
 #### Security (2)
 
@@ -131,22 +161,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.shippeo.com)
 - [Documentation](https://developers.shippeo.com)
 - [Sign up](https://developers.shippeo.com)
+- [Terms of service](https://www.shippeo.com/legal-documents/terms-of-use)
+- [Privacy policy](https://www.shippeo.com/legal-documents/privacy-policy)
+- [GitHub](https://github.com/shippeo)
 - [Status](https://shippeo.statuspage.io)
 
 ## API Evangelist rating
 
-**Kin Score 24.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 50.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 23.7 |
+| Discoverability | 73.2 |
+| Contract quality | 55.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 13.1 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 22.2** — agent-aware
+**Agent readiness 27.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -156,10 +189,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -169,8 +202,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shippeo/](https://apis.io/providers/shippeo/).
 
