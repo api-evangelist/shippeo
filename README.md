@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Shippeo is a real-time transportation and multimodal supply-chain visibility platform, giving shippers, carriers, and logistics teams predictive and real-time information for all their deliveries across road, rail, sea, and air. Through its developer portal (developers.shippeo.com) Shippeo exposes REST APIs and webhooks so TMS, ERP, and control-tower systems can submit transport orders (tours) for tracking, feed GPS positions, retrieve predictive ETAs, statuses, and milestone events, and subscribe to real-time "Events-out" notifications. API access is enterprise and customer-provisioned - applications and OAuth2 client IDs are created in the portal after contracting with Shippeo.
+Shippeo is a global leader in real-time multimodal transportation visibility, helping major shippers and logistics service providers deliver exceptional customer service and achieve operational excellence. The platform offers predictive and real-time information for deliveries across road, rail, sea, and air, with APIs and webhooks that enable TMS, ERP, and control‑tower systems to submit transport orders, feed GPS positions, retrieve ETAs, statuses, milestone events, and receive real‑time event notifications. API access is enterprise‑grade, with OAuth2 client IDs provisioned through the developer portal after contracting with Shippeo.
 
 **Areas:** Supply Chain · Transportation Visibility · Real-Time Visibility · Logistics · Shipment Tracking · ETA · Freight · Supply Chain Visibility · Software-as-a-Service
 
